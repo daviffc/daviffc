@@ -1,193 +1,121 @@
 
-<div align="center">
+# Hey, I'm Davi! 👋
 
-# 👋 Hey, I'm Davi Coelho
+### Junior Backend Developer | Java • Spring Boot • TypeScript
 
-### 💻 Computer Science Student | Backend Developer
-
-Building software, designing backend systems and exploring software engineering.
-
-<br/>
-
-<a href="https://github.com/daviffc">
-  <img src="https://img.shields.io/badge/GitHub-daviffc-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://www.linkedin.com/in/davicoelhozzz">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="mailto:">
-  <img src="https://img.shields.io/badge/Location-Brazil-239B56?style=for-the-badge&logo=googlemaps&logoColor=white" />
-</a>
-
-</div>
+Building backend applications and exploring software engineering through practical projects, clean architecture, and problem-solving.
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 
-I'm a Computer Science student at **UDESC**, based in Joinville, Brazil, focused on Backend Development and Software Engineering.
+I'm a Computer Science student at **UDESC** in Joinville, Brazil, focused on backend development and software engineering.
 
-I enjoy building applications that go beyond basic CRUD operations, exploring software architecture, domain modeling, persistence, automated testing, security and CI/CD.
+I'm interested in building maintainable applications, designing REST APIs, working with relational databases, and understanding the engineering decisions behind reliable software.
 
-- 🎓 Computer Science @ UDESC
-- ☕ Backend development with Java & Spring Boot
-- 🟦 Backend development with TypeScript & Node.js
-- 🏗️ Interested in software architecture and system design
-- 🚀 Currently building **ARIS**, a workflow automation engine
-- 🎯 Looking for Junior Backend Developer opportunities
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=java,ts,js&theme=dark" />
-
-### Backend & Frameworks
-
-<img src="https://skillicons.dev/icons?i=spring,nodejs,nestjs,express&theme=dark" />
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" />
-
-### Database & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=postgres,prisma,docker,maven,githubactions&theme=dark" />
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark" />
-
-</div>
+- 🎓 Computer Science student at UDESC.
+- ⚙️ Focused on backend development and REST APIs.
+- ☕ Java & Spring Boot.
+- 🟦 TypeScript & Node.js.
+- 🧠 Interested in software architecture, testing, and system design.
+- 🚀 Currently developing ARIS, a workflow automation engine.
 
 ---
 
-## 🚀 Featured Projects
+## Tech Stack
 
-### ⭐ ARIS — Workflow Automation Engine
+**Languages**
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=java,ts,js" />
 
-<a href="https://github.com/daviffc/Aris-TaskScheduller">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github" />
-</a>
-<img src="https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring_Boot-3.5-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+**Backend & Frameworks**
 
-</div>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,nestjs,express" />
 
-A backend workflow automation engine designed to manage scheduled and manually triggered workflows, ordered execution steps and persistent execution history.
+**Frontend**
 
-**⚙️ Engineering Highlights**
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
 
-- Workflow orchestration and execution lifecycle management.
-- Interval-based and manual triggers.
-- Retry policies with configurable backoff.
+**Databases & Tools**
+
+<img src="https://skillicons.dev/icons?i=postgres,prisma,docker,maven,githubactions,git,github" />
+
+---
+
+## Featured Projects
+
+### 🔧 ARIS — Workflow Automation Engine
+
+A backend engineering project built with Java 21 and Spring Boot, focused on workflow orchestration, scheduled execution, and reliability.
+
+**Highlights:**
+- Multi-step workflow execution.
+- Scheduled and manually triggered workflows.
+- Retry policies and configurable backoff.
 - Asynchronous execution with bounded thread pools.
-- PostgreSQL persistence using Spring JDBC.
-- Versioned database migrations with Flyway.
+- PostgreSQL persistence with Spring JDBC.
+- Database migrations with Flyway.
 - Unit and integration testing with JUnit 5 and Testcontainers.
-- Docker containerization and GitHub Actions CI/CD.
-- Container publishing through GitHub Container Registry.
+- Docker and GitHub Actions CI/CD.
 
-**Technology Stack**
+**Tech:** `Java 21` · `Spring Boot` · `PostgreSQL` · `Docker` · `Maven`
 
-`Java 21` `Spring Boot` `PostgreSQL` `Spring JDBC` `Flyway` `JUnit 5` `Testcontainers` `Docker` `Maven` `GitHub Actions`
-
----
+[**Repository →**](https://github.com/daviffc/Aris-TaskScheduller)
 
 ### 📋 TaskManager — Kanban Application
 
-<div align="center">
+A full-stack task management application built with Next.js and TypeScript.
 
-<a href="https://github.com/daviffc/TaskManager">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github" />
-</a>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-
-</div>
-
-A full-stack Kanban task management application built with modern web technologies.
-
-**✨ Features**
-
+**Highlights:**
 - Drag-and-drop task organization.
-- Email/password and Google authentication.
+- Authentication with NextAuth.js.
+- PostgreSQL persistence with Prisma.
 - Google Calendar integration.
-- Customizable task colors.
-- Dark and light themes.
-- Persistent data with PostgreSQL and Prisma.
+- Customizable task colors and themes.
 
-**Technology Stack**
+**Tech:** `Next.js` · `TypeScript` · `Prisma` · `PostgreSQL` · `Tailwind CSS`
 
-`Next.js` `TypeScript` `Tailwind CSS` `Prisma` `PostgreSQL` `NextAuth.js` `dnd-kit`
+[**Repository →**](https://github.com/daviffc/TaskManager)
 
 ---
 
-## 💼 Professional Experience
+## 💼 Experience
 
-### Konvex Jr. — Junior Enterprise
+**Konvex Jr. — Junior Enterprise**
 
-Experience in a collaborative software development environment, contributing to a healthcare ERP platform initially focused on psychologists.
-
-**Areas of contribution**
+Collaborative software development experience contributing to a healthcare ERP platform.
 
 - CI/CD pipeline implementation.
 - Homologation and production environments.
-- Docker-based deployment infrastructure.
-- Application deployment and automation workflows.
-- Collaborative software development.
+- Docker-based deployment workflows.
+- Collaborative development and engineering practices.
 
 ---
 
-## 📊 GitHub Analytics
+## What I'm Learning
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=daviffc&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daviffc&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=daviffc&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 📚 Currently Improving
-
-- Advanced Java & Spring Boot.
+- Advanced Java and Spring Boot.
 - Software architecture and Domain-Driven Design.
-- Database performance and transaction management.
+- Database modeling and transaction management.
 - Automated testing and application reliability.
 - CI/CD and deployment automation.
-- Backend security and system design.
 
 ---
 
+## GitHub Statistics
+
 <div align="center">
-
-### 🤝 Let's Connect!
-
-**Open to Junior Backend Developer opportunities**
-
-<a href="https://www.linkedin.com/in/davicoelhozzz">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-
-<a href="https://github.com/daviffc">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
-</a>
-
-<br/><br/>
-
-*Building, learning and engineering better software.*
-
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=daviffc&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daviffc&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
+
+---
+
+## Let's Connect
+
+I'm open to Junior Backend Developer opportunities and conversations about software engineering.
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/davicoelhozzz)
+- 🐙 [GitHub](https://github.com/daviffc)
+
+*Building, learning, and improving one project at a time.*
