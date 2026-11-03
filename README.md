@@ -1,155 +1,145 @@
-<div align="center">
 
-# Hey, I'm Davi! 👋
+<h1 align="center">Hi, I'm Davi Coelho</h1>
 
-### Junior Backend Developer | Java • Spring Boot • TypeScript
+<h3 align="center">Computer Science Student | Backend Developer</h3>
 
-Building backend applications, REST APIs, and tools focused on
-clean code, maintainability, and practical problem-solving.
+<p align="center">
+  Java · Spring Boot · TypeScript · Node.js · PostgreSQL
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daviffc)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davicoelhozzz/)
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/davicoelhozzz">LinkedIn</a>
+  ·
+  <a href="https://github.com/daviffc">GitHub</a>
+</p>
 
 ---
 
 ## About Me
 
-I'm a Computer Science student at **UDESC (Santa Catarina State University)** in Joinville, Brazil, focused on backend development and software engineering.
+I'm a Computer Science student at UDESC (Santa Catarina State University), based in Joinville, Brazil, focused on backend development and software engineering.
 
-I'm currently developing my skills in Java, Spring Boot, TypeScript, and Node.js, building projects to apply software design principles, API development, database integration, and automated testing.
+I enjoy building backend systems that go beyond basic CRUD operations, exploring software architecture, domain modeling, database persistence, automated testing, security, and deployment workflows.
 
-I also have experience with **Konvex Jr.**, a junior enterprise, where I had the opportunity to work in a collaborative environment and gain experience beyond the technical side of software development.
+My main development focus is Java with Spring Boot and TypeScript with Node.js.
 
-I'm looking for a **Junior Backend Developer opportunity** where I can contribute to real projects, learn from experienced developers, and grow as a software engineer.
+Currently looking for **Junior Backend Developer opportunities**, where I can contribute to real-world software projects and continue growing as an engineer.
 
-- 🎓 Computer Science student at UDESC.
-- ⚙️ Focused on backend development and REST APIs.
-- ☕ Developing applications with Java and Spring Boot.
-- 🟦 Building backend projects with TypeScript and Node.js.
-- 🧠 Interested in software architecture, testing, and maintainable code.
-- 🚀 Always working on personal projects to improve my engineering skills.
+## Technical Skills
 
----
+**Languages**
+- Java
+- TypeScript
+- JavaScript
 
-## Tech Stack
+**Backend**
+- Spring Boot
+- Node.js
+- NestJS
+- Express
+- REST APIs
 
-### Languages
+**Frontend**
+- React
+- Next.js
+- Tailwind CSS
 
-<div>
-  <img src="https://skillicons.dev/icons?i=java,ts,js,c,haskell" />
-</div>
+**Databases & ORM**
+- PostgreSQL
+- Prisma
+- SQL
+- Flyway
 
-### Backend & Frameworks
+**DevOps & Tools**
+- Docker
+- Maven
+- Git & GitHub
+- GitHub Actions
+- CI/CD
 
-<div>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express" />
-</div>
-
-### Databases & Tools
-
-<div>
-  <img src="https://skillicons.dev/icons?i=postgres,docker,maven,git,github,vscode,idea" />
-</div>
-
-### Currently Working With
-
-- **Java & Spring Boot:** Backend development, REST APIs, dependency injection, and application structure.
-- **TypeScript & Node.js:** API development, asynchronous programming, and server-side applications.
-- **PostgreSQL:** Relational databases, SQL, and data persistence.
-- **Maven:** Dependency management, project builds, and development workflows.
-- **Git & GitHub:** Version control, branching, and collaborative development.
-- **Testing & Software Design:** Improving code reliability, separation of responsibilities, and maintainability.
+**Engineering Practices**
+- Object-Oriented Programming
+- Domain-Driven Design fundamentals
+- Layered Architecture
+- Automated Testing
+- API Security
+- Database Modeling
 
 ---
 
 ## Featured Projects
 
-### 🔧 Aris — Task Scheduling & Workflow Engine
+### ARIS — Workflow & Task Scheduling Engine
 
-A work-in-progress project focused on workflow execution and task scheduling, built with Java and Spring Boot.
+**Java · Spring Boot · PostgreSQL · Maven · Docker**
 
-Aris is an opportunity to explore backend engineering concepts beyond basic CRUD applications, including execution engines, scheduling, concurrency, and failure handling.
+An ongoing backend engineering project focused on workflow orchestration and scheduled task execution.
 
-**Highlights:**
-- Multi-step workflow execution.
-- Interval-based task scheduling.
-- Execution status and result tracking.
-- Retry handling for failed steps.
-- Layered architecture separating API, business logic, domain, and execution components.
+Designed to explore backend engineering challenges beyond conventional CRUD applications, with emphasis on execution lifecycle, persistence, reliability, and extensibility.
 
-**Tech:** Java · Spring Boot · Maven · REST API · Concurrency
+**Key engineering features:**
+- Multi-step workflow orchestration.
+- Scheduled and manually triggered executions.
+- Workflow and execution persistence with PostgreSQL.
+- Database versioning and migrations with Flyway.
+- Execution status tracking and logging.
+- Retry handling and failure management.
+- Separation of domain, application, and infrastructure responsibilities.
+- Automated checks and CI/CD workflows.
+- Security hardening, including protection against SSRF.
 
-**Status:** In development.
-
-[Repository](YOUR_ARIS_REPOSITORY_URL)
-
-### 🎬 Backend Movie Watchlist
-
-A backend project for organizing movies and user watchlists, with a focus on API design and application structure.
-
-**Planned features:**
-- User management and authentication.
-- Movie watchlists.
-- RESTful endpoints.
-- Database integration.
-
-**Tech:** TypeScript · Node.js · Express · Prisma · PostgreSQL
-
-[Repository](https://github.com/daviffc/BackendMovieWatchList.js)
-
-### 📋 Task Manager — Java
-
-A Java project developed to practice object-oriented programming, application organization, and task management logic.
-
-**Focus:**
-- Object-oriented programming.
-- Collections and data manipulation.
-- Separation of responsibilities.
-- Core Java fundamentals.
-
-[Repository](https://github.com/Shorkzzz/primeiro-gerenciador-de-tarefas-java)
+[Explore ARIS Repository](https://github.com/daviffc/ArisTaskScheduller)
 
 ---
 
-## What I'm Learning
+### TaskManager — Kanban Task Management
 
-I'm continuously improving my understanding of the concepts that make backend systems reliable and maintainable:
+**Next.js · TypeScript · PostgreSQL · Prisma · NextAuth.js**
 
-- Java and the Spring ecosystem.
-- REST API design and HTTP fundamentals.
-- Relational databases and data modeling.
-- Software architecture and domain-driven design fundamentals.
-- Unit and integration testing.
-- Dependency management and build automation with Maven.
-- Git workflows and collaborative software development.
+A full-stack task management application built around a Kanban workflow.
 
-I believe the best way to learn software engineering is to build projects, understand the decisions behind the code, and improve through iteration.
+**Key features:**
+- Drag-and-drop task organization.
+- Authentication with email/password and Google.
+- Google Calendar integration.
+- PostgreSQL persistence with Prisma.
+- Customizable task colors.
+- Dark and light themes.
+
+[Explore TaskManager Repository](https://github.com/daviffc/TaskManager)
 
 ---
 
-## GitHub Statistics
+## Professional Experience
 
-<div align="center">
+**Konvex Jr. — Junior Enterprise**
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=daviffc&show_icons=true&theme=midnight-purple&hide_border=true" alt="Davi's GitHub statistics" />
+Experience working in a collaborative software development environment, contributing to a real-world healthcare ERP platform.
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daviffc&layout=compact&theme=midnight-purple&hide_border=true" alt="Most used programming languages" />
+Areas of involvement:
+- Backend and application development.
+- CI/CD pipeline implementation.
+- Deployment workflow organization.
+- Homologation and production environments.
+- Docker-based infrastructure.
 
-</div>
+---
+
+## Currently Improving
+
+- Advanced Java and Spring Boot development.
+- Backend architecture and system design.
+- Database design and transaction management.
+- Automated testing and application reliability.
+- CI/CD and deployment automation.
+- Secure and maintainable API development.
 
 ---
 
 ## Let's Connect
 
-I'm open to junior opportunities, collaborative projects, and conversations about backend development and software engineering.
+I'm open to Junior Backend Developer opportunities, technical collaborations, and conversations about software engineering.
 
-- **GitHub:** [@daviffc](https://github.com/daviffc)
-- **LinkedIn:** [Davi Ferreira Coelho](https://www.linkedin.com/in/davicoelhozzz/)
+- LinkedIn: https://www.linkedin.com/in/davicoelhozzz
+- GitHub: https://github.com/daviffc
 
-<div align="center">
-
-*Building, learning, and improving one project at a time.*
-
-</div>
