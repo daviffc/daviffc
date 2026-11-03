@@ -42,9 +42,9 @@ I'm interested in building maintainable applications, designing REST APIs, worki
 
 ---
 
-## Featured Projects
+## 🔧 Featured Projects
 
-### 🔧 ARIS — Workflow Automation Engine
+### ARIS — Workflow Automation Engine
 
 A backend engineering project built with Java 21 and Spring Boot, focused on workflow orchestration, scheduled execution, and reliability.
 
@@ -62,7 +62,7 @@ A backend engineering project built with Java 21 and Spring Boot, focused on wor
 
 [**Repository →**](https://github.com/daviffc/Aris-TaskScheduller)
 
-### 📋 TaskManager — Kanban Application
+### TaskManager — Kanban Application
 
 A full-stack task management application built with Next.js and TypeScript.
 
@@ -115,7 +115,7 @@ Collaborative software development experience contributing to a healthcare ERP p
 
 I'm open to Junior Backend Developer opportunities and conversations about software engineering.
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/davicoelhozzz)
-- 🐙 [GitHub](https://github.com/daviffc)
+-  [LinkedIn](https://www.linkedin.com/in/davicoelhozzz)
+-  [GitHub](https://github.com/daviffc)
 
 *Building, learning, and improving one project at a time.*
