@@ -4,8 +4,6 @@
 
 Computer Science student at **UDESC** (Joinville, Brazil). I build REST APIs, AI assistants grounded in company documents, and the CI/CD that ships them.
 
-**Open to remote internships and junior roles, in Brazil or abroad.** English: C2 (EF SET 76/100).
-
 ---
 
 ## 💼 Experience
@@ -18,7 +16,7 @@ Computer Science student at **UDESC** (Joinville, Brazil). I build REST APIs, AI
 
 **DUSKELL** · Founder · Nov 2026 – present
 
-Automation and AI for small businesses: process diagnosis, automations, document-based AI assistants and system integrations. → [davi-coelho-site.pages.dev](https://davi-coelho-site.pages.dev)
+Automation and AI for small businesses: process diagnosis, automations, document-based AI assistants and system integrations. → [davi-coelho-site.pages.dev/empresas](https://davi-coelho-site.pages.dev/empresas/)
 
 ---
 
@@ -48,3 +46,7 @@ Java 21 · Spring Boot · PostgreSQL · Flyway · JUnit 5 · Testcontainers · D
 ## 📫 Contact
 
 [LinkedIn](https://www.linkedin.com/in/davicoelhozzz) · davifcoelho@hotmail.com
+
+---
+
+Open to remote internships and junior roles (Brazil or abroad). English: C2 (EF SET 76/100).
